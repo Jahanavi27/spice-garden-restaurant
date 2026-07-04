@@ -1,0 +1,42 @@
+.loader-wrapper {
+  position: fixed;
+  inset: 0;
+
+  background: #1a1a1a;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 99999;
+}
+
+.loader-wrapper h2 {
+  margin-top: 20px;
+
+  color: #c89b3c;
+
+  font-family:
+    "Playfair Display",
+    serif;
+}
+
+.loader-circle {
+  width: 70px;
+  height: 70px;
+
+  border-radius: 50%;
+
+  border: 5px solid #333;
+  border-top-color: #c89b3c;
+
+  animation:
+    spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

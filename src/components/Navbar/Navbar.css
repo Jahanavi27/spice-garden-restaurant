@@ -1,0 +1,94 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  transition: 0.3s ease;
+  padding: 20px 0;
+}
+
+.navbar-scrolled {
+  background: rgba(18,18,18,0.92);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo h2 {
+  color: #c89b3c;
+  font-size: 1.8rem;
+  font-family: "Playfair Display", serif;
+}
+
+.desktop-nav {
+  display: flex;
+  gap: 30px;
+}
+
+.desktop-nav a,
+.mobile-menu a {
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+.desktop-nav a:hover,
+.active-link {
+  color: #c89b3c;
+}
+
+.book-btn {
+  background: #c89b3c;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+}
+
+.mobile-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #1a1a1a;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  transform: translateY(-200%);
+  transition: 0.3s;
+}
+
+.mobile-menu.open {
+  transform: translateY(0);
+}
+
+@media (max-width: 992px) {
+  .desktop-nav,
+  .book-btn {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .mobile-book-btn {
+    display: block;
+  }
+}
